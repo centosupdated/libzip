@@ -2,7 +2,7 @@
 
 Name:    libzip
 Version: 1.5.1
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: C library for reading, creating, and modifying zip archives
 
 License: BSD
@@ -107,6 +107,9 @@ make check
 
 
 %changelog
+* Wed May 15 2019 Joe Orton <jorton@redhat.com> - 1.5.1-2
+- rebuild (#1695587)
+
 * Wed Apr 11 2018 Remi Collet <remi@remirepo.net> - 1.5.1-1
 - update to 1.5.1
 - drop dependency on zlib-devel and bzip2-devel no more
